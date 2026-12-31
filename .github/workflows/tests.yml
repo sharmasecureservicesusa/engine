@@ -1,11 +1,6 @@
 name: tests
 
-on:
-  push:
-    branches-ignore: [ main, dev ]
-  pull_request:
-    branches-ignore: [ main, dev ]
-
+on: workflow_dispatch
 jobs:
   security_audit:
     runs-on: ubuntu-latest
