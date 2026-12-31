@@ -1,9 +1,6 @@
 name: engine-release
 
-on:
-  push:
-    branches: main
-
+on: workflow_dispatch
 jobs:
   engine-release:
     runs-on: ubuntu-latest
